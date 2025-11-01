@@ -1,0 +1,7 @@
+/bin/
+/vendor/
+/.env
+*.log
+*.sqlite
+*.db
+db_data/
