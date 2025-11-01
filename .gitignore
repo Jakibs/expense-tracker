@@ -1,7 +1,19 @@
+
+.env
+
+
 /bin/
-/vendor/
-/.env
-*.log
-*.sqlite
-*.db
-db_data/
+/*.exe
+
+# Кэш Go
+*.mod.cache
+*.sum
+*.test
+
+# Docker volume data
+pgdata/
+
+# IDE и редакторы
+.idea/
+.vscode/
+*.iml
