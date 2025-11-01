@@ -5,15 +5,15 @@
 /bin/
 /*.exe
 
-# Кэш Go
+
 *.mod.cache
 *.sum
 *.test
 
-# Docker volume data
+
 pgdata/
 
-# IDE и редакторы
+
 .idea/
 .vscode/
 *.iml
